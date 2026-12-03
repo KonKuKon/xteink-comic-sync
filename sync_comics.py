@@ -527,7 +527,7 @@ def process():
         if not chapters:
             continue
 
-        CHUNK_SIZE = 40
+        CHUNK_SIZE = 20
         chunks = [chapters[i:i + CHUNK_SIZE] for i in range(0, len(chapters), CHUNK_SIZE)]
         for c_idx, chunk in enumerate(chunks, 1):
             tar_filename = f"{folder}.tar.gz" if len(chunks) == 1 else f"{folder}__p{c_idx}.tar.gz"
