@@ -722,7 +722,7 @@ echo "[HOÀN TẤT] $MSG"
 """
 
     sh_path = os.path.join(DIST_DIR, "xteink_cloud_sync.sh")
-    with open(sh_path, "w", encoding="utf-8") as f:
+    with open(sh_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(sync_sh)
     print(f"\nGenerated phone sync script: {sh_path}")
     print(f"Total synced comics: {total_archives}")

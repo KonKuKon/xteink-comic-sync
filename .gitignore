@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dist/
+staging/
+*.log
+.gh_token
+.sync_state.json
+run_sync.bat
